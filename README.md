@@ -41,3 +41,7 @@ import { DialogRoot, DialogTrigger, DialogPortal, DialogPopup } from "@xoroh/axi
 ## License
 
 MIT © Xoroh
+
+## Working in this repository
+
+[Agent guidance](AGENTS.md) · [Documentation map](docs/README.md)
