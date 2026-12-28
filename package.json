@@ -23,9 +23,9 @@
     "build": "bun run --filter @xoroh/axis build"
   },
   "devDependencies": {
-    "@arethetypeswrong/cli": "^0.18.5",
-    "@biomejs/biome": "^2.5.14",
-    "@changesets/cli": "^3.0.3",
+    "@arethetypeswrong/cli": "^0.18.6",
+    "@biomejs/biome": "^2.6.12",
+    "@changesets/cli": "^3.2.0",
     "publint": "^0.3.24"
   },
   "overrides": {
