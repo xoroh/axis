@@ -14,3 +14,4 @@ jobs:
           python3 -m venv "$RUNNER_TEMP/guidance"
           "$RUNNER_TEMP/guidance/bin/python" -m pip install PyYAML==6.0.2
           "$RUNNER_TEMP/guidance/bin/python" tools/check-guidance.py
+          node scripts/check-public-hygiene.mjs
