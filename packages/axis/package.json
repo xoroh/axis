@@ -92,7 +92,7 @@
     "react-native": ">=0.86 <0.89"
   },
   "devDependencies": {
-    "@babel/runtime": "^7.28.0",
+    "@babel/runtime": "^8.1.8",
     "@react-native/babel-preset": "^0.87.1",
     "@react-native/jest-preset": "0.87.1",
     "@testing-library/react": "^16.3.0",
